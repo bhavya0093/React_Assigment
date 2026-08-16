@@ -1,23 +1,12 @@
-import logo from './logo.svg';
+
 import './App.css';
+import Trendingsong from './Sections/Section-1/TrendingSong';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Welcome To My React Zomato App</h1>
+      <Trendingsong />
     </div>
   );
 }
