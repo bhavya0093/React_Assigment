@@ -10,6 +10,11 @@ import LikeButton from './Sections/Section-4/LikeButton';
 import CartItem from './Sections/Section-4/CartItem';
 import SongVote from './Sections/Section-4/SongVote';
 import ratingSection from './Sections/Section-4/RatingSelector';
+import LikeButtons from './Sections/Section-5/LikeButton';
+import SearchButton from './Sections/Section-5/SearchBar';
+import LoginForm from './Sections/Section-5/LoginForm';
+import PlayList from './Sections/Section-5/PlaylistAdder';
+
 function App() {
   return (
     <div>
@@ -29,11 +34,16 @@ function App() {
       <UserProfile username="Bhavya" followers={10} />
 
     {/*---------- Session - 4 ----------*/}
-    <LikeButton />  
+        <LikeButton />  
+        <CartItem itemname = "iPhone 13" />
+        <SongVote />
+        <ratingSection />
 
-    <CartItem itemname = "iPhone 13" />
-    <SongVote />
-    <ratingSection />
+      {/*---------- Session - 5 ----------*/}
+        <LikeButtons />
+        <SearchButton />
+        <LoginForm />
+        <PlayList />
     </div>
 
   );
