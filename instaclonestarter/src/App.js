@@ -14,6 +14,11 @@ import LikeButtons from './Sections/Section-5/LikeButton';
 import SearchButton from './Sections/Section-5/SearchBar';
 import LoginForm from './Sections/Section-5/LoginForm';
 import PlayList from './Sections/Section-5/PlaylistAdder';
+import NameList from './Sections/Section-6/pactice';
+import PlayLists from './Sections/Section-6/Playlist';
+import OrderStatus from './Sections/Section-6/OrderStatus';
+import FollowerList from './Sections/Section-6/FollowerList';
+import CartSummary from './Sections/Section-6/CartSummary';
 
 function App() {
   return (
@@ -44,6 +49,23 @@ function App() {
         <SearchButton />
         <LoginForm />
         <PlayList />
+
+        {/*---------- Session - 6 ----------*/}
+        <NameList />
+        <PlayLists song={[
+          { title: "Calm Down", artist: "Rema" },
+          { title: "Perfect", artist: "Ed Sheeran" },
+          { title: "Believer", artist: "Imagine Dragons" },
+        ]} />
+        <OrderStatus order={true} />
+        <FollowerList follow={["Bhavya", "Rahul", "Jeel"]}/>
+        <CartSummary
+        item={[
+            { name: "Pizza", price: 299 },
+            { name: "Burger", price: 199 },
+            { name: "Pasta", price: 249 }
+        ]}
+    />
     </div>
 
   );
