@@ -51,6 +51,14 @@ import {
 
 import NotificationDemo from "./Sections/Section-10/NotificationDemo";
 
+import TrendingMovies from "./Sections/Section-11/TrendingMovies";
+import AddPlaylist from "./Sections/Section-11/AddPlaylist";
+import RestaurantSearch from "./Sections/Section-11/RestaurantSearch";
+import CommentForm from "./Sections/Section-11/CommentForm";
+
+import TrendingSongs1 from "./Sections/Section-12/TrendingSongs";
+import IPLScores from "./Sections/Section-12/IPLScores";
+
 function App() {
   const [theme, setTheme] = useState("light");
   return (
@@ -154,6 +162,19 @@ function App() {
       <NotificationProvider>
       <NotificationDemo />
       </NotificationProvider>
+
+
+      {/* Session 11 */}
+      <h1>Session 11 - Axios & API Integration</h1>
+
+      <TrendingMovies />
+      <AddPlaylist />
+      <RestaurantSearch />
+      <CommentForm />
+
+      {/* Session 12 */}
+      <TrendingSongs1 />
+      <IPLScores />
     </div>
   );
 }
