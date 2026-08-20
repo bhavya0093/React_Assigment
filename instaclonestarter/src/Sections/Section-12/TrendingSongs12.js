@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function TrendingSongs() {
+function TrendingSongs12() {
   const [songs, setSongs] = useState([]);
   const [error, setError] = useState(false);
 
@@ -51,4 +51,4 @@ function TrendingSongs() {
   );
 }
 
-export default TrendingSongs;
+export default TrendingSongs12;

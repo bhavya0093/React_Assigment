@@ -56,7 +56,7 @@ import AddPlaylist from "./Sections/Section-11/AddPlaylist";
 import RestaurantSearch from "./Sections/Section-11/RestaurantSearch";
 import CommentForm from "./Sections/Section-11/CommentForm";
 
-import TrendingSongs1 from "./Sections/Section-12/TrendingSongs";
+import TrendingSongs12 from "./Sections/Section-12/TrendingSongs12";
 import IPLScores from "./Sections/Section-12/IPLScores";
 
 function App() {
@@ -173,7 +173,7 @@ function App() {
       <CommentForm />
 
       {/* Session 12 */}
-      <TrendingSongs1 />
+      <TrendingSongs12 />
       <IPLScores />
     </div>
   );
