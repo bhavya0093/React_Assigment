@@ -1,14 +1,17 @@
-function PlayLists({song}){
-    return (
-        <div>
-            <h1>Song PlayList</h1>
-            <ul>
-            {song.map((song,index) =>(
-                <li key={index}>{song.title} - {song.artist}</li>
-            ))}
-            </ul>
-        </div>
-    );
+function Playlist({ songs }) {
+  return (
+    <div>
+      <h2>Spotify Playlist</h2>
+
+      <ul>
+        {songs.map((song, index) => (
+          <li key={index}>
+            {song.title} - {song.artist}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 }
 
-export default PlayLists;
+export default Playlist;
