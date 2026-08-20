@@ -1,4 +1,9 @@
 import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { useState } from "react";
+import ThemeContext from "./Sections/Section-10/ThemeContext";
+import ThemeToggle from "./Sections/Section-10/ThemeToggle";
+
 
 import Trendingsong from "./Sections/Section-1/TrendingSong";
 
@@ -29,7 +34,25 @@ import IPLScoreFetch from "./Sections/Section-7/IPLScoreFetcher";
 import MovieSuggestions from "./Sections/Section-7/MovieSuggestions";
 import DataFetcher from "./Sections/Section-7/DataFetcher";
 
+import AddToPlaylist from "./Sections/Section-8/AddToPlaylist";
+import FeedbackForm from "./Sections/Section-8/FeedbackForm";
+import LoginForm2 from "./Sections/Section-8/LoginForm";
+import SearchBar from "./Sections/Section-8/SearchBar";
+
+import Navbar from "./Sections/Section-9/Navbar";
+import HomePage from "./Sections/Section-9/HomePage";
+import DealsPage from "./Sections/Section-9/DealsPage";
+import CartPage from "./Sections/Section-9/CartPage";
+import NotFound from "./Sections/Section-9/NotFound";
+
+import {
+  NotificationProvider,
+} from "./Sections/Section-10/NotificationContext";
+
+import NotificationDemo from "./Sections/Section-10/NotificationDemo";
+
 function App() {
+  const [theme, setTheme] = useState("light");
   return (
     <div>
       <h1>Welcome To My React Zomato App</h1>
@@ -92,7 +115,45 @@ function App() {
       <MovieSuggestions />
       <DataFetcher />
 
+      {/* Session 8 */}
+      <SearchBar />
+      <LoginForm2 />
+      <AddToPlaylist />
+      <FeedbackForm />
 
+      {/* Session 9 */}
+      <BrowserRouter>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/deals" element={<DealsPage />} />
+        <Route path="/cart" element={<CartPage />} />
+
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
+
+
+      {/* Session 10 */}
+      <ThemeContext.Provider value={{ theme, setTheme }}>
+      <div
+        style={{
+          backgroundColor: theme === "light" ? "white" : "#222",
+          color: theme === "light" ? "black" : "white",
+          minHeight: "100vh",
+          padding: "20px",
+        }}
+      >
+        <ThemeToggle />
+
+        {/* Tera existing Router code */}
+      </div>
+      </ThemeContext.Provider>
+
+      <NotificationProvider>
+      <NotificationDemo />
+      </NotificationProvider>
     </div>
   );
 }
